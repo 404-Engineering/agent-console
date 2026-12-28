@@ -1,0 +1,3 @@
+● The migration will rewrite the table.
+
+Continue with the migration? (y/n)

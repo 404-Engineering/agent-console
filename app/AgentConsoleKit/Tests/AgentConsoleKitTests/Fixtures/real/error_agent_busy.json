@@ -1,0 +1,5 @@
+{
+  "code": "agent_busy",
+  "error": "refused",
+  "message": "the agent is not idle (working)"
+}

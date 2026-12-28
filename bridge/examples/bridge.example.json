@@ -1,0 +1,41 @@
+{
+  "server_id": "linux",
+  "listen_host": "100.100.100.1",
+  "listen_port": 8765,
+  "host_names": [
+    "server1.example.ts.net"
+  ],
+  "owner_login": "user@example.com",
+  "self_node": "nEXAMPLE0CNTRL",
+  "peer_nodes": [
+    "nEXAMPLE9CNTRL"
+  ],
+  "devices_path": "~/.config/agent-console/devices.json",
+  "audit_dir": "~/.local/state/agent-console/audit",
+  "state_dir": "~/.local/state/agent-console",
+  "agents_root": "~/agents",
+  "departments_path": "~/.config/agent-console/departments.json",
+  "notify_path": "~/.config/agent-console/notify.json",
+  "herdr_socket": "~/.config/herdr/herdr.sock",
+  "herdr_bin": "~/.local/bin/herdr",
+  "transcripts_root": "~/.claude/projects",
+  "repos": [
+    "~/projects/agent-console"
+  ],
+  "read_only": true,
+  "jobs_source": "systemd",
+  "launchd_agents_dir": "~/Library/LaunchAgents",
+  "launchd_label_prefixes": [],
+  "peer_health_urls": {
+    "mac": "http://100.100.100.2:8765/health"
+  },
+  "mac_sleep_is_normal": false,
+  "search_retention_days": 90,
+  "whois_backend": "localapi",
+  "whois_socket": "/run/tailscale/tailscaled.sock",
+  "vpn_cli": "/Applications/Tailscale.app/Contents/MacOS/Tailscale",
+  "local_socket": {
+    "enabled": false,
+    "path": "~/.agent-console/bridge/bridge.sock"
+  }
+}

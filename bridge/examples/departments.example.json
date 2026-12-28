@@ -1,0 +1,15 @@
+{
+  "departments": [
+    {"id": "coordinator", "name": "Coordinator", "folder": "agents/coordinator", "server_id": "mac",
+     "workspaces": ["coordinator"], "start": null, "stop": null},
+    {"id": "workshop", "name": "Workshop", "folder": "agents/workshop", "server_id": "linux",
+     "workspaces": ["workshop"], "stall_minutes": 30,
+     "start": ["herdr", "agent", "start", "--cwd", "~/agents/workshop"], "stop": null},
+    {"id": "sensitive-team", "name": "Sensitive team", "folder": "agents/sensitive-team",
+     "server_id": "mac", "workspaces": ["sensitive-manager", "sensitive-team"],
+     "stall_minutes": 20, "sensitive": true, "start": null, "stop": null,
+     "jobs": ["com.example.sensitive-morning", "sensitive-morning.timer", "sensitive-close.timer"]},
+    {"id": "research", "name": "Research", "folder": "agents/research",
+     "server_id": "mac", "workspaces": ["research"]}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "format": "csv",
+  "row_count": 1,
+  "truncated": false,
+  "max_rows": 10000,
+  "malformed_skipped": 0,
+  "filter": {},
+  "server_id": "linux",
+  "content": "ts,event,device\r\n1797606000.0,control,Mac\r\n",
+  "filename": "audit-2026-12.csv"
+}

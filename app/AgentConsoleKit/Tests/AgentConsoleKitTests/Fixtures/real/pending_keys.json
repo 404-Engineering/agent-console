@@ -1,0 +1,19 @@
+{
+  "pending": {
+    "action": "keys",
+    "confirm_not_before": 1797606000.0,
+    "created_at": 1797606000.0,
+    "department_id": "workshop",
+    "expires_at": 1797606060.0,
+    "hash": "aa2c85328ca3b0d49901ef499ca140fd6561b24e01d70b86daafb7d9102a5729",
+    "id": "EhlVmtjt4TtGbxb_TnxmhZecmEIGxU65",
+    "keys": [
+      "esc"
+    ],
+    "server_id": "linux",
+    "terminal_id": "term_aaa2",
+    "tier": "2",
+    "typed_name_required": false,
+    "workspace_label": "workshop"
+  }
+}

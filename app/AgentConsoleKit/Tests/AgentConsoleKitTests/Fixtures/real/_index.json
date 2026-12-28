@@ -1,0 +1,247 @@
+{
+  "alert_ack": {
+    "method": "POST",
+    "path": "/v1/alerts/linux:missed_job:sensitive-morning/ack",
+    "status": 200
+  },
+  "alerts": {
+    "method": "GET",
+    "path": "/v1/alerts?include_resolved=1",
+    "status": 200
+  },
+  "audit": {
+    "method": "GET",
+    "path": "/v1/audit",
+    "status": 200
+  },
+  "audit_export_json": {
+    "method": "GET",
+    "path": "/v1/audit/export?format=json",
+    "status": 200
+  },
+  "confirm_sent": {
+    "method": "POST",
+    "path": "/v1/confirm",
+    "status": 200
+  },
+  "devices": {
+    "method": "GET",
+    "path": "/v1/devices",
+    "status": 200
+  },
+  "error_agent_busy": {
+    "method": "POST",
+    "path": "/v1/input/text",
+    "status": 409
+  },
+  "error_bad_request": {
+    "method": "GET",
+    "path": "/v1/alerts?limit=abc",
+    "status": 400
+  },
+  "error_forbidden": {
+    "method": "GET",
+    "path": "/v1/state",
+    "status": 403
+  },
+  "error_method_not_allowed": {
+    "method": "DELETE",
+    "path": "/v1/state",
+    "status": 405
+  },
+  "error_no_such_pending": {
+    "method": "POST",
+    "path": "/v1/confirm",
+    "status": 404
+  },
+  "error_not_found": {
+    "method": "GET",
+    "path": "/v1/nope",
+    "status": 404
+  },
+  "error_not_open": {
+    "method": "POST",
+    "path": "/v1/alerts/linux:usage_floor:weekly/ack",
+    "status": 409
+  },
+  "error_older_than_retention": {
+    "method": "GET",
+    "path": "/v1/transcripts/<id>",
+    "status": 410
+  },
+  "error_prompt_changed": {
+    "method": "POST",
+    "path": "/v1/approve",
+    "status": 409
+  },
+  "error_rate_limited_control": {
+    "method": "POST",
+    "path": "/v1/approve",
+    "status": 429
+  },
+  "error_rate_limited_search": {
+    "method": "GET",
+    "path": "/v1/search",
+    "status": 429
+  },
+  "error_secret_text": {
+    "method": "POST",
+    "path": "/v1/input/text",
+    "status": 422
+  },
+  "error_unknown_pane": {
+    "method": "POST",
+    "path": "/v1/input/text",
+    "status": 404
+  },
+  "error_use_approve": {
+    "method": "POST",
+    "path": "/v1/input/keys",
+    "status": 409
+  },
+  "graph": {
+    "method": "GET",
+    "path": "/v1/graph?finished_24h=1",
+    "status": 200
+  },
+  "health": {
+    "method": "GET",
+    "path": "/health",
+    "status": 200
+  },
+  "jobs": {
+    "method": "GET",
+    "path": "/v1/jobs",
+    "status": 200
+  },
+  "journal_day": {
+    "method": "GET",
+    "path": "/v1/journal/2026-12-18",
+    "status": 200
+  },
+  "journal_list": {
+    "method": "GET",
+    "path": "/v1/journal",
+    "status": 200
+  },
+  "kanban": {
+    "method": "GET",
+    "path": "/v1/kanban",
+    "status": 200
+  },
+  "lifecycle_done": {
+    "method": "POST",
+    "path": "/v1/confirm",
+    "status": 200
+  },
+  "pending_approve": {
+    "method": "POST",
+    "path": "/v1/approve",
+    "status": 202
+  },
+  "pending_keys": {
+    "method": "POST",
+    "path": "/v1/input/keys",
+    "status": 202
+  },
+  "pending_lifecycle_start": {
+    "method": "POST",
+    "path": "/v1/departments/ops/start",
+    "status": 202
+  },
+  "pending_lifecycle_stop": {
+    "method": "POST",
+    "path": "/v1/departments/ops/stop",
+    "status": 202
+  },
+  "pending_list": {
+    "method": "GET",
+    "path": "/v1/pending",
+    "status": 200
+  },
+  "search": {
+    "method": "GET",
+    "path": "/v1/search?q=zebra",
+    "status": 200
+  },
+  "sent_text": {
+    "method": "POST",
+    "path": "/v1/input/text",
+    "status": 200
+  },
+  "state": {
+    "method": "GET",
+    "path": "/v1/state",
+    "status": 200
+  },
+  "stream_changes": {
+    "method": "WS",
+    "path": "/v1/stream",
+    "status": null
+  },
+  "stream_closed": {
+    "method": "WS",
+    "path": "/v1/stream",
+    "status": null
+  },
+  "stream_error": {
+    "method": "WS",
+    "path": "/v1/stream",
+    "status": null
+  },
+  "stream_frame": {
+    "method": "WS",
+    "path": "/v1/stream",
+    "status": null
+  },
+  "stream_heartbeat": {
+    "method": "WS",
+    "path": "/v1/stream",
+    "status": null
+  },
+  "stream_opened": {
+    "method": "WS",
+    "path": "/v1/stream",
+    "status": null
+  },
+  "stream_pong": {
+    "method": "WS",
+    "path": "/v1/stream",
+    "status": null
+  },
+  "stream_snapshot": {
+    "method": "WS",
+    "path": "/v1/stream",
+    "status": null
+  },
+  "transcript": {
+    "method": "GET",
+    "path": "/v1/transcripts/aaaaaaaa-1111-2222-3333-444444444444",
+    "status": 200
+  },
+  "usage": {
+    "method": "GET",
+    "path": "/v1/usage",
+    "status": 200
+  },
+  "usage_at_floor": {
+    "method": "GET",
+    "path": "/v1/usage",
+    "status": 200
+  },
+  "waiting": {
+    "method": "GET",
+    "path": "/v1/waiting",
+    "status": 200
+  },
+  "waiting_answer": {
+    "method": "POST",
+    "path": "/v1/waiting/2026-12-18-workshop-001/answer",
+    "status": 200
+  },
+  "whoami": {
+    "method": "GET",
+    "path": "/v1/whoami",
+    "status": 200
+  }
+}

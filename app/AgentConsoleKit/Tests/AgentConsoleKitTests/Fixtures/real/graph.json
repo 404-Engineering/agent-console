@@ -1,0 +1,315 @@
+{
+  "counts": {
+    "edges": {
+      "can_route_to/fixed": 4,
+      "has_session/herdr": 6,
+      "runs_on/herdr": 6
+    },
+    "nodes": {
+      "department": 4,
+      "coordinator": 1,
+      "job": 1,
+      "server": 1,
+      "session": 6
+    }
+  },
+  "edges": [
+    {
+      "confidence": "reliable",
+      "first_seen": 1797606000.0,
+      "from": "dept:workshop",
+      "kind": "has_session",
+      "last_seen": 1797606000.0,
+      "source": "herdr",
+      "to": "session:linux:term_aaa1"
+    },
+    {
+      "confidence": "reliable",
+      "first_seen": 1797606000.0,
+      "from": "dept:workshop",
+      "kind": "has_session",
+      "last_seen": 1797606000.0,
+      "source": "herdr",
+      "to": "session:linux:term_aaa2"
+    },
+    {
+      "confidence": "reliable",
+      "first_seen": 1797606000.0,
+      "from": "dept:workshop",
+      "kind": "has_session",
+      "last_seen": 1797606000.0,
+      "source": "herdr",
+      "to": "session:linux:term_aaa3"
+    },
+    {
+      "confidence": "reliable",
+      "first_seen": 1797606000.0,
+      "from": "dept:research",
+      "kind": "has_session",
+      "last_seen": 1797606000.0,
+      "source": "herdr",
+      "to": "session:linux:term_bbb1"
+    },
+    {
+      "confidence": "reliable",
+      "first_seen": 1797606000.0,
+      "from": "dept:sensitive",
+      "kind": "has_session",
+      "last_seen": 1797606000.0,
+      "source": "herdr",
+      "to": "session:linux:term_ttt1"
+    },
+    {
+      "confidence": "reliable",
+      "first_seen": 1797606000.0,
+      "from": "dept:sensitive",
+      "kind": "has_session",
+      "last_seen": 1797606000.0,
+      "source": "herdr",
+      "to": "session:linux:term_ttt2"
+    },
+    {
+      "confidence": "reliable",
+      "first_seen": 1797606000.0,
+      "from": "coordinator",
+      "kind": "can_route_to",
+      "last_seen": 1797606000.0,
+      "source": "fixed",
+      "to": "dept:workshop"
+    },
+    {
+      "confidence": "reliable",
+      "first_seen": 1797606000.0,
+      "from": "coordinator",
+      "kind": "can_route_to",
+      "last_seen": 1797606000.0,
+      "source": "fixed",
+      "to": "dept:ops"
+    },
+    {
+      "confidence": "reliable",
+      "first_seen": 1797606000.0,
+      "from": "coordinator",
+      "kind": "can_route_to",
+      "last_seen": 1797606000.0,
+      "source": "fixed",
+      "to": "dept:research"
+    },
+    {
+      "confidence": "reliable",
+      "first_seen": 1797606000.0,
+      "from": "coordinator",
+      "kind": "can_route_to",
+      "last_seen": 1797606000.0,
+      "source": "fixed",
+      "to": "dept:sensitive"
+    },
+    {
+      "confidence": "reliable",
+      "first_seen": 1797606000.0,
+      "from": "session:linux:term_aaa1",
+      "kind": "runs_on",
+      "last_seen": 1797606000.0,
+      "source": "herdr",
+      "to": "server:linux"
+    },
+    {
+      "confidence": "reliable",
+      "first_seen": 1797606000.0,
+      "from": "session:linux:term_aaa2",
+      "kind": "runs_on",
+      "last_seen": 1797606000.0,
+      "source": "herdr",
+      "to": "server:linux"
+    },
+    {
+      "confidence": "reliable",
+      "first_seen": 1797606000.0,
+      "from": "session:linux:term_aaa3",
+      "kind": "runs_on",
+      "last_seen": 1797606000.0,
+      "source": "herdr",
+      "to": "server:linux"
+    },
+    {
+      "confidence": "reliable",
+      "first_seen": 1797606000.0,
+      "from": "session:linux:term_bbb1",
+      "kind": "runs_on",
+      "last_seen": 1797606000.0,
+      "source": "herdr",
+      "to": "server:linux"
+    },
+    {
+      "confidence": "reliable",
+      "first_seen": 1797606000.0,
+      "from": "session:linux:term_ttt1",
+      "kind": "runs_on",
+      "last_seen": 1797606000.0,
+      "source": "herdr",
+      "to": "server:linux"
+    },
+    {
+      "confidence": "reliable",
+      "first_seen": 1797606000.0,
+      "from": "session:linux:term_ttt2",
+      "kind": "runs_on",
+      "last_seen": 1797606000.0,
+      "source": "herdr",
+      "to": "server:linux"
+    }
+  ],
+  "finished_24h": true,
+  "generated_at": 1797606000.0,
+  "meta": {
+    "coordinator_session_rule": null,
+    "spawn_exits_without_start": 0,
+    "spawn_lines_malformed": 0,
+    "subagents_unlinked": 0
+  },
+  "nodes": [
+    {
+      "department_id": "workshop",
+      "folder": "agents/workshop",
+      "id": "dept:workshop",
+      "kind": "department",
+      "label": "Workshop",
+      "server_id": "linux"
+    },
+    {
+      "department_id": "ops",
+      "folder": "agents/ops",
+      "id": "dept:ops",
+      "kind": "department",
+      "label": "Ops",
+      "server_id": "linux"
+    },
+    {
+      "department_id": "research",
+      "folder": "agents/research",
+      "id": "dept:research",
+      "kind": "department",
+      "label": "Research",
+      "server_id": "linux"
+    },
+    {
+      "department_id": "sensitive",
+      "folder": "agents/sensitive",
+      "id": "dept:sensitive",
+      "kind": "department",
+      "label": "Sensitive",
+      "server_id": "linux"
+    },
+    {
+      "id": "coordinator",
+      "kind": "coordinator",
+      "label": "Coordinator",
+      "pane_id": null,
+      "server_id": null,
+      "session_id": null,
+      "source": "fixed",
+      "state": null,
+      "terminal_id": null
+    },
+    {
+      "department_id": "sensitive",
+      "id": "job:linux:sensitive-morning",
+      "job_kind": "systemd",
+      "kind": "job",
+      "label": "sensitive-morning",
+      "server_id": "linux"
+    },
+    {
+      "id": "server:linux",
+      "kind": "server",
+      "label": "linux",
+      "reachable": true,
+      "server_id": "linux"
+    },
+    {
+      "agent": "claude",
+      "cwd": "/home/user/agents/workshop",
+      "department_id": "workshop",
+      "id": "session:linux:term_aaa1",
+      "kind": "session",
+      "label": "workshop",
+      "name": "pm",
+      "pane_id": "w1:p1",
+      "server_id": "linux",
+      "state": "working",
+      "terminal_id": "term_aaa1",
+      "workspace_label": "workshop"
+    },
+    {
+      "agent": "claude",
+      "cwd": "/home/user/agents/workshop",
+      "department_id": "workshop",
+      "id": "session:linux:term_aaa2",
+      "kind": "session",
+      "label": "workshop",
+      "name": null,
+      "pane_id": "w1:p2",
+      "server_id": "linux",
+      "state": "idle",
+      "terminal_id": "term_aaa2",
+      "workspace_label": "workshop"
+    },
+    {
+      "agent": null,
+      "cwd": "/home/user/agents/workshop",
+      "department_id": "workshop",
+      "id": "session:linux:term_aaa3",
+      "kind": "session",
+      "label": "workshop",
+      "name": null,
+      "pane_id": "w1:p3",
+      "server_id": "linux",
+      "state": "idle",
+      "terminal_id": "term_aaa3",
+      "workspace_label": "workshop"
+    },
+    {
+      "agent": "claude",
+      "cwd": "/home/user/agents/research",
+      "department_id": "research",
+      "id": "session:linux:term_bbb1",
+      "kind": "session",
+      "label": "research",
+      "name": null,
+      "pane_id": "w2:p1",
+      "server_id": "linux",
+      "state": "blocked_approval",
+      "terminal_id": "term_bbb1",
+      "workspace_label": "research"
+    },
+    {
+      "agent": "claude",
+      "cwd": "/home/user/agents/sensitive",
+      "department_id": "sensitive",
+      "id": "session:linux:term_ttt1",
+      "kind": "session",
+      "label": "sensitive",
+      "name": null,
+      "pane_id": "w4:p1",
+      "server_id": "linux",
+      "state": "idle",
+      "terminal_id": "term_ttt1",
+      "workspace_label": "sensitive"
+    },
+    {
+      "agent": null,
+      "cwd": "/home/user/agents/sensitive",
+      "department_id": "sensitive",
+      "id": "session:linux:term_ttt2",
+      "kind": "session",
+      "label": "sensitive",
+      "name": null,
+      "pane_id": "w4:p2",
+      "server_id": "linux",
+      "state": "idle",
+      "terminal_id": "term_ttt2",
+      "workspace_label": "sensitive"
+    }
+  ],
+  "window_s": 86400
+}

@@ -1,0 +1,27 @@
+{
+  "answered": true,
+  "item": {
+    "id": "2026-12-18-workshop-001",
+    "status": "answered",
+    "kind": "decision",
+    "from": "workshop",
+    "session": "linux/term_aaa1",
+    "created": 1797438300.0,
+    "options": [
+      "A",
+      "B"
+    ],
+    "free_text": false,
+    "answer": "A",
+    "answered_at": "2026-12-18T10:00:00-05:00",
+    "answered_by": "iPhone"
+  },
+  "tell": {
+    "requested": true,
+    "sent": false,
+    "code": "other_department",
+    "message": "pane is in another department",
+    "terminal_id": "term_aaa1",
+    "session": "linux/term_aaa1"
+  }
+}

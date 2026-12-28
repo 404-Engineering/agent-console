@@ -1,0 +1,6 @@
+{
+  "v": 1,
+  "type": "error",
+  "code": "too_many_sockets",
+  "message": "too many sockets"
+}

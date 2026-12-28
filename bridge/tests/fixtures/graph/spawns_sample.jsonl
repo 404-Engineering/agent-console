@@ -1,0 +1,7 @@
+{"ts":"2026-12-18T09:00:00+00:00","machine":"linux","parent":"w1:p1","parent_session":"sess-pm-1","child_kind":"claude-p","child_id":"E1","brief":"briefs/example-spawned.md","report":"notes/example-report.md","model":"claude-sonnet-5-5","pid":1111,"job":null,"prompt":"SECRET-PROMPT-TEXT"}
+{"event":"exit","child_id":"E1","code":0,"ts":"2026-12-18T09:30:00+00:00"}
+not json at all
+{"ts":"bad","child_id":"E2"}
+{"ts":"2026-12-18T10:00:00+00:00","machine":"linux","parent":"w9:p9","child_kind":"claude-p","child_id":"E3","brief":"briefs/example-lost-parent.md","pid":2222}
+{"ts":"2026-12-18T10:30:00+00:00","machine":"linux","child_kind":"claude-p","child_id":"J1","brief":"briefs/example-job.md","job":"example.nightly"}
+{"event":"exit","child_id":"NOPE","code":1}

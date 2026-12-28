@@ -1,0 +1,41 @@
+{
+  "v": 1,
+  "type": "changes",
+  "counter": 7,
+  "ts": 1797606001.0,
+  "sessions": [
+    {
+      "server_id": "linux",
+      "terminal_id": "term_aaa2",
+      "pane_id": "w1:p2",
+      "tab_id": "w1:t1",
+      "workspace_id": "w1",
+      "agent": "claude",
+      "name": null,
+      "terminal_title": "workshop",
+      "cwd": "/home/user/agents/workshop",
+      "foreground_cwd": null,
+      "herdr_status": "idle",
+      "agent_session": "aaaaaaaa-1111-2222-3333-444444444444",
+      "state_change_seq": 4,
+      "completion_seq": null,
+      "revision": 17,
+      "last_output_at": 1797605990.0,
+      "prompt_card": null,
+      "suggestion_suspected": false,
+      "last_sent": "approved: 1",
+      "last_sent_at": 1797605000.0,
+      "department_id": "workshop",
+      "paused_banner": false,
+      "state": "idle",
+      "may_be_waiting": false,
+      "idle_question_shaped": false,
+      "duplicate": false,
+      "stale": false,
+      "stale_age_s": null
+    }
+  ],
+  "removed": [
+    "term_gone"
+  ]
+}

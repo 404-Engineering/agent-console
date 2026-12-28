@@ -1,0 +1,83 @@
+{
+  "events": [
+    {
+      "five_hour_pct": 80.0,
+      "floor": "five_hour",
+      "kind": "floor_reached",
+      "t": 1797602400.0,
+      "weekly_pct": 85.0
+    },
+    {
+      "five_hour_pct": 80.0,
+      "floor": null,
+      "kind": "pause_set",
+      "t": 1797602410.0,
+      "weekly_pct": 85.0
+    }
+  ],
+  "generated_at": 1797606000.0,
+  "hours": 24,
+  "readings": [
+    {
+      "five_hour_pct": 40.0,
+      "t": 1797598800.0,
+      "weekly_pct": 80.0
+    },
+    {
+      "five_hour_pct": 50.0,
+      "t": 1797599400.0,
+      "weekly_pct": 81.0
+    },
+    {
+      "five_hour_pct": 60.0,
+      "t": 1797600000.0,
+      "weekly_pct": 82.0
+    },
+    {
+      "five_hour_pct": 70.0,
+      "t": 1797600600.0,
+      "weekly_pct": 83.0
+    },
+    {
+      "five_hour_pct": 80.0,
+      "t": 1797601200.0,
+      "weekly_pct": 84.0
+    },
+    {
+      "five_hour_pct": 90.0,
+      "t": 1797601800.0,
+      "weekly_pct": 85.0
+    },
+    {
+      "five_hour_pct": 100.0,
+      "t": 1797602400.0,
+      "weekly_pct": 86.0
+    },
+    {
+      "five_hour_pct": 110.0,
+      "t": 1797603000.0,
+      "weekly_pct": 87.0
+    },
+    {
+      "five_hour_pct": 120.0,
+      "t": 1797603600.0,
+      "weekly_pct": 88.0
+    },
+    {
+      "five_hour_pct": 130.0,
+      "t": 1797604200.0,
+      "weekly_pct": 89.0
+    },
+    {
+      "five_hour_pct": 140.0,
+      "t": 1797604800.0,
+      "weekly_pct": 90.0
+    },
+    {
+      "five_hour_pct": 150.0,
+      "t": 1797605400.0,
+      "weekly_pct": 91.0
+    }
+  ],
+  "skipped_lines": 0
+}

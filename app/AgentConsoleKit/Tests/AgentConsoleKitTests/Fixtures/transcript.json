@@ -1,0 +1,23 @@
+{
+  "generated_at": 1797606000.0,
+  "session_id": "aaaaaaaa-1111-2222-3333-444444444444",
+  "department": "workshop",
+  "server": "linux",
+  "hidden_lines": 1,
+  "older_messages_cut": 0,
+  "limit": 200,
+  "before_cursor": "c1.eyJtIjoxMjM0NX0",
+  "after_cursor": "c1.eyJtIjo5ODc2NX0",
+  "partial": false,
+  "subagent_files_skipped": 0,
+  "messages": [
+    {
+      "time": "2026-12-18T17:00:00Z",
+      "ts": 1797602400.0,
+      "role": "user",
+      "agent_id": null,
+      "subagent": false,
+      "text": "find the zebra"
+    }
+  ]
+}

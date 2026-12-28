@@ -1,0 +1,20 @@
+{
+  "pending": {
+    "id": "r4nd1",
+    "hash": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "tier": "3T",
+    "action": "department_start",
+    "server_id": "linux",
+    "terminal_id": "",
+    "created_at": 1797606000.0,
+    "expires_at": 1797606060.0,
+    "confirm_not_before": 1797606005.0,
+    "typed_name_required": true,
+    "department_id": "sensitive",
+    "workspace_label": "sensitive",
+    "argv": [
+      "/home/user/bin/start-sensitive",
+      "--name=[hidden]"
+    ]
+  }
+}

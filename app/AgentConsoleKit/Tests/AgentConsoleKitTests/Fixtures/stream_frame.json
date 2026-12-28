@@ -1,0 +1,12 @@
+{
+  "v": 1,
+  "type": "frame",
+  "terminal_id": "term_aaa1",
+  "seq": 3,
+  "full": true,
+  "cols": 120,
+  "rows": 40,
+  "mode": "observe",
+  "encoding": "ansi",
+  "bytes": "G1sySkhlbGxv"
+}

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Template for the Mac bridge LaunchAgent (MB7). See README.md.
+     Install as ~/Library/LaunchAgents/local.agentconsole.bridge.plist after replacing
+     /Users/USERNAME with the real home folder (launchd does not expand ~).
+     No node ids or addresses here: those live only in ~/.config/agent-console/.
+     TAILSCALE_BE_CLI=1 is the D1 workaround; it only takes effect once whois.cli_env()
+     passes it through to the VPN child process. -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>local.agentconsole.bridge</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/opt/homebrew/bin/python3</string>
+		<string>-m</string>
+		<string>console_bridge</string>
+		<string>--config</string>
+		<string>/Users/USERNAME/.config/agent-console/bridge.json</string>
+		<string>serve</string>
+	</array>
+	<key>WorkingDirectory</key>
+	<string>/Users/USERNAME/Documents/Projects/agent-console/bridge</string>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>PATH</key>
+		<string>/usr/bin:/bin:/usr/sbin:/sbin</string>
+		<key>TAILSCALE_BE_CLI</key>
+		<string>1</string>
+	</dict>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<true/>
+	<key>ThrottleInterval</key>
+	<integer>30</integer>
+	<key>ProcessType</key>
+	<string>Background</string>
+	<key>StandardOutPath</key>
+	<string>/Users/USERNAME/Library/Logs/agent-console/bridge.out.log</string>
+	<key>StandardErrorPath</key>
+	<string>/Users/USERNAME/Library/Logs/agent-console/bridge.err.log</string>
+</dict>
+</plist>

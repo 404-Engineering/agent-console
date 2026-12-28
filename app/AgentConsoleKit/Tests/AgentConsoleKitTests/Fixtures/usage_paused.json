@@ -1,0 +1,30 @@
+{
+  "generated_at": 1797606000.0,
+  "state": "ok",
+  "problem": null,
+  "age_s": 60.0,
+  "taken_at": 1797605940.0,
+  "five_hour_pct": 19.0,
+  "weekly_pct": 91.0,
+  "five_hour_resets_at": 1797620000.0,
+  "weekly_resets_at": "2026-12-21T00:00:00Z",
+  "source": "claude-code-statusline",
+  "at_floor": [
+    "weekly"
+  ],
+  "pause_recommended": true,
+  "pause_flag": true,
+  "paused": true,
+  "pause": {
+    "reason": "usage floor reached: weekly 91%",
+    "reading_time": 1797605940.0,
+    "floors": [
+      "weekly"
+    ],
+    "set_at": 1797606000.0
+  },
+  "floors": {
+    "weekly_pct": 85.0,
+    "five_hour_pct": 80.0
+  }
+}

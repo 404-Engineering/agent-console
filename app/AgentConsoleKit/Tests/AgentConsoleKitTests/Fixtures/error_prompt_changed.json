@@ -1,0 +1,24 @@
+{
+  "error": "refused",
+  "code": "prompt_changed",
+  "message": "prompt changed",
+  "prompt_card": {
+    "kind": "permission",
+    "title": "Bash command",
+    "text": "Bash command\nls -la\nDo you want to proceed?",
+    "options": [
+      {
+        "key": "1",
+        "label": "Yes",
+        "selected": true
+      },
+      {
+        "key": "2",
+        "label": "No",
+        "selected": false
+      }
+    ],
+    "prompt_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "secret_suspected": false
+  }
+}

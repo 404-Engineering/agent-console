@@ -1,0 +1,51 @@
+{
+  "counter": 9,
+  "removed": [],
+  "server": {
+    "bridge_host": null,
+    "bridge_url": null,
+    "capabilities": {},
+    "herdr_version": "0.9.5",
+    "id": "linux",
+    "last_seen": 1797686851.374267,
+    "load_note": null,
+    "name": "linux",
+    "protocol": 22,
+    "reachable": true
+  },
+  "sessions": [
+    {
+      "agent": "claude",
+      "agent_session": "11111111-1111-1111-1111-111111111111",
+      "completion_seq": 2,
+      "cwd": "/home/user/agents/workshop",
+      "department_id": null,
+      "duplicate": false,
+      "foreground_cwd": "/home/user/agents/workshop",
+      "herdr_status": "done",
+      "idle_question_shaped": false,
+      "last_output_at": 1797686850.9517038,
+      "last_sent": null,
+      "last_sent_at": null,
+      "may_be_waiting": false,
+      "name": "pm",
+      "pane_id": "w1:p1",
+      "paused_banner": false,
+      "prompt_card": null,
+      "revision": 10,
+      "server_id": "linux",
+      "stale": false,
+      "stale_age_s": 0.0,
+      "state": "done",
+      "state_change_seq": 5,
+      "suggestion_suspected": null,
+      "tab_id": "w1:t1",
+      "terminal_id": "term_aaa1",
+      "terminal_title": "Build the bridge",
+      "workspace_id": "w1"
+    }
+  ],
+  "ts": 1797686851.3941896,
+  "type": "changes",
+  "v": 1
+}

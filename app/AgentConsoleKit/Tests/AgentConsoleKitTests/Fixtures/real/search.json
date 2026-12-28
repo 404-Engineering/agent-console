@@ -1,0 +1,55 @@
+{
+  "cursor": "0",
+  "filter": {
+    "department": null,
+    "from": null,
+    "q_terms": 1,
+    "role": null,
+    "session": null,
+    "to": null
+  },
+  "generated_at": 1797606000.0,
+  "hidden": 0,
+  "hits": [
+    {
+      "agent_id": null,
+      "department": "workshop",
+      "role": "user",
+      "server": "linux",
+      "session_id": "aaaaaaaa-1111-2222-3333-444444444444",
+      "snippet": "zebra three",
+      "subagent": false,
+      "time": "2026-12-18T14:00:02Z",
+      "ts": 1797602402.0
+    },
+    {
+      "agent_id": null,
+      "department": "workshop",
+      "role": "user",
+      "server": "linux",
+      "session_id": "aaaaaaaa-1111-2222-3333-444444444444",
+      "snippet": "another zebra here",
+      "subagent": false,
+      "time": "2026-12-18T14:00:01Z",
+      "ts": 1797602401.0
+    },
+    {
+      "agent_id": null,
+      "department": "workshop",
+      "role": "user",
+      "server": "linux",
+      "session_id": "aaaaaaaa-1111-2222-3333-444444444444",
+      "snippet": "find the zebra",
+      "subagent": false,
+      "time": "2026-12-18T14:00:00Z",
+      "ts": 1797602400.0
+    }
+  ],
+  "indexed_at": "2026-12-18T15:00:00Z",
+  "limit": 20,
+  "next_cursor": null,
+  "next_offset": null,
+  "offset": 0,
+  "total": 3,
+  "truncated": false
+}

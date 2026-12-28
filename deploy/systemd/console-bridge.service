@@ -1,0 +1,71 @@
+# Agent Console bridge on a Linux server: a systemd --user service.
+#
+# Installed by deploy/install-linux.sh into ~/.config/systemd/user/ (the script does not
+# start it). Steps, checks and undo: README.md and deploy/uninstall-linux.sh.
+#
+# Assumes the repo lives at ~/projects/agent-console and the config at
+# ~/.config/agent-console/bridge.json. The bridge itself refuses any listen address that
+# is not a vpn address (config.py), so this unit adds no address of its own.
+#
+# Hardening choices (systemd user manager):
+#   * Active: NoNewPrivileges, UMask, and the seccomp-based options below. They need no
+#     namespaces, so they work in a user unit.
+#   * Left out: PrivateTmp, ProtectSystem, ProtectHome, PrivateUsers, ProtectProc. In a
+#     user unit these need an unprivileged user namespace; where the kernel has
+#     kernel.apparmor_restrict_unprivileged_userns=1, the unit would likely fail with
+#     226/NAMESPACE. ProtectHome would also hide ~/agents, ~/.claude/projects, the herdr
+#     socket and ~/.ssh (push), which the bridge reads. They can be tried later as a
+#     drop-in.
+
+[Unit]
+Description=Agent Console bridge (vpn only)
+Documentation=file:%h/projects/agent-console/README.md
+# A user unit cannot order itself after system units such as tailscaled.service or
+# network-online.target. ExecStartPre below waits for the vpn address instead.
+# Give up after 10 failed starts in 30 minutes (Restart= below backs off up to 2 min).
+StartLimitIntervalSec=30min
+StartLimitBurst=10
+
+[Service]
+Type=simple
+WorkingDirectory=%h/projects/agent-console/bridge
+Environment=PYTHONPATH=%h/projects/agent-console/bridge
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+# Wait (up to 180 s) until the configured listen_host is on a local interface, that is,
+# until the VPN daemon has brought its interface up. Binds and listens on nothing.
+ExecStartPre=/usr/bin/python3 -I %h/projects/agent-console/deploy/wait-for-vpn.py --config %h/.config/agent-console/bridge.json --timeout 180
+ExecStart=/usr/bin/python3 -m console_bridge serve --config %h/.config/agent-console/bridge.json
+TimeoutStartSec=240
+# SIGTERM to the bridge first (it shuts down its observers itself), then SIGKILL to anything
+# left in the cgroup (herdr observer children) after TimeoutStopSec.
+KillMode=mixed
+TimeoutStopSec=20
+
+# Restart on a crash or a failed start, backing off 5 s, growing to at most 2 min.
+Restart=on-failure
+RestartSec=5s
+RestartSteps=5
+RestartMaxDelaySec=2min
+
+# Files the bridge creates (audit, journal, search index, device list) are private.
+UMask=0077
+
+# Hardening that works in a user unit without namespaces.
+NoNewPrivileges=yes
+LockPersonality=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+SystemCallArchitectures=native
+# AF_UNIX: herdr and tailscaled sockets; AF_INET/6: the listener and SSH to the push host;
+# AF_NETLINK: `ip` in ExecStartPre.
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6 AF_NETLINK
+
+# Resource ceilings (need cpu, memory and pids delegated to the user manager).
+MemoryHigh=512M
+MemoryMax=1G
+TasksMax=256
+
+[Install]
+WantedBy=default.target

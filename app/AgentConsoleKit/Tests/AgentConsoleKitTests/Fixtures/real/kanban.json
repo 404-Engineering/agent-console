@@ -1,0 +1,38 @@
+{
+  "columns": [
+    {
+      "cards": [],
+      "count": 0,
+      "name": "Brief written"
+    },
+    {
+      "cards": [],
+      "count": 0,
+      "name": "Running"
+    },
+    {
+      "cards": [],
+      "count": 0,
+      "name": "Waiting on you"
+    },
+    {
+      "cards": [],
+      "count": 0,
+      "name": "Done"
+    },
+    {
+      "cards": [],
+      "count": 0,
+      "name": "Committed or pushed"
+    }
+  ],
+  "departments": [],
+  "filter": {
+    "department": null,
+    "project": null
+  },
+  "generated_at": 1797606000.0,
+  "problems": [],
+  "projects": [],
+  "total": 0
+}

@@ -1,0 +1,19 @@
+{
+  "pending": {
+    "action": "department_start",
+    "argv": [
+      "/home/user/bin/ops-start"
+    ],
+    "confirm_not_before": 1797606000.0,
+    "created_at": 1797606000.0,
+    "department_id": "ops",
+    "expires_at": 1797606060.0,
+    "hash": "1dbb2e0ea56408138861a39d2f5fcb8fcbe63bb663c6494a40a7da46c21fcbb6",
+    "id": "fqS-fdgyVV233D0HWj0sZW9O84TpIv51",
+    "server_id": "linux",
+    "terminal_id": "",
+    "tier": "3",
+    "typed_name_required": true,
+    "workspace_label": ""
+  }
+}

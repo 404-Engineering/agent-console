@@ -1,0 +1,7 @@
+● I found two config files that could apply. Which one should I update, the
+  user file or the project file?
+
+────────────────────────────────────────────────────────────────────────────────
+❯ Try "fix the failing test"
+────────────────────────────────────────────────────────────────────────────────
+  ? for shortcuts

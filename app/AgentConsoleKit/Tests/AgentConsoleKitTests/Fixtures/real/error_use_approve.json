@@ -1,0 +1,5 @@
+{
+  "code": "use_approve",
+  "error": "refused",
+  "message": "the agent is showing a prompt: answer it with POST /v1/approve (only Esc and Ctrl+C are sent as keys while blocked)"
+}

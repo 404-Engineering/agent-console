@@ -1,0 +1,83 @@
+{
+  "v": 1,
+  "type": "snapshot",
+  "counter": 6,
+  "ts": 1797606000.0,
+  "server": {
+    "id": "linux",
+    "name": "Linux server",
+    "bridge_url": "http://100.100.100.60:8765",
+    "bridge_host": "server1.example.ts.net",
+    "herdr_version": "0.9.0",
+    "protocol": 1,
+    "capabilities": {
+      "observe": true
+    },
+    "reachable": true,
+    "last_seen": 1797606000.0,
+    "load_note": null
+  },
+  "workspaces": [
+    {
+      "server_id": "linux",
+      "workspace_id": "w1",
+      "label": "workshop",
+      "number": 1,
+      "herdr_status": "working",
+      "pane_count": 2,
+      "tab_count": 1,
+      "focused": true,
+      "department_id": "workshop"
+    }
+  ],
+  "sessions": [
+    {
+      "server_id": "linux",
+      "terminal_id": "term_aaa1",
+      "pane_id": "w1:p1",
+      "tab_id": "w1:t1",
+      "workspace_id": "w1",
+      "agent": "claude",
+      "name": null,
+      "terminal_title": "workshop",
+      "cwd": "/home/user/agents/workshop",
+      "foreground_cwd": null,
+      "herdr_status": "blocked",
+      "agent_session": "aaaaaaaa-1111-2222-3333-444444444444",
+      "state_change_seq": 4,
+      "completion_seq": null,
+      "revision": 17,
+      "last_output_at": 1797605990.0,
+      "prompt_card": {
+        "kind": "permission",
+        "title": "Bash command",
+        "text": "Bash command\nls -la\nDo you want to proceed?",
+        "options": [
+          {
+            "key": "1",
+            "label": "Yes",
+            "selected": true
+          },
+          {
+            "key": "2",
+            "label": "No",
+            "selected": false
+          }
+        ],
+        "prompt_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "secret_suspected": false
+      },
+      "suggestion_suspected": false,
+      "last_sent": "approved: 1",
+      "last_sent_at": 1797605000.0,
+      "department_id": "workshop",
+      "paused_banner": false,
+      "state": "blocked_approval",
+      "may_be_waiting": false,
+      "idle_question_shaped": false,
+      "duplicate": false,
+      "stale": false,
+      "stale_age_s": null
+    }
+  ]
+}

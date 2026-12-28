@@ -1,0 +1,10 @@
+{
+  "action": "department_start",
+  "department_id": "ops",
+  "done": true,
+  "exit_code": 0,
+  "output_first_line": "ok",
+  "pending_id": "fqS-fdgyVV233D0HWj0sZW9O84TpIv51",
+  "result": "done",
+  "tier": "3"
+}

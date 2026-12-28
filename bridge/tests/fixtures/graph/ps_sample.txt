@@ -1,0 +1,12 @@
+    PID    PPID                  STARTED COMMAND
+      1       0 Fri Dec 18 08:00:00 2026 /sbin/init
+   2000       1 Fri Dec 18 08:01:00 2026 herdr server
+   2100    2000 Fri Dec 18 08:02:00 2026 -bash
+   2110    2100 Fri Dec 18 09:00:00 2026 claude --model claude-opus-5-5 --permission-mode auto Read CLAUDE.md, then work
+   3000    2110 Fri Dec 18 10:00:05 2026 /bin/bash -c source /tmp/snap.sh && eval claude -p ...
+   3001    3000 Fri Dec 18 10:00:05 2026 /home/user/.local/bin/claude -p You are engineer B9. Read briefs/example-common.md and briefs/example-graph.md in full and carry them out. SECRET-PROMPT-TEXT --model claude-sonnet-5-5
+   3100    3001 Fri Dec 18 10:00:30 2026 /bin/bash -c ls
+   3200    3100 Fri Dec 18 10:00:31 2026 claude -p You are engineer N1. Read briefs/example-nested.md now
+   4000    2100 Fri Dec 18 10:05:00 2026 claude -p You are engineer Z9. Read briefs/example-orphan.md
+   5000       1 Fri Dec 18 10:06:00 2026 python3 -m http.server
+  garbage line here

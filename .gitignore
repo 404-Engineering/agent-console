@@ -1,0 +1,42 @@
+# Secrets and credentials: never commit
+.env
+.env.*
+*.pem
+*.key
+id_*
+*.p12
+*.mobileprovision
+secrets/
+
+# Real bridge config (copy bridge/examples/*.example.json and keep the real files out of git)
+/bridge.json
+/devices.json
+/departments.json
+/notify.json
+/servers.json
+/bridge/bridge.json
+/bridge/devices.json
+/bridge/departments.json
+/bridge/notify.json
+
+# Agent tooling and local state
+.claude/
+CLAUDE.md
+.mcp.json
+*.jsonl.local
+.venv/
+.build/
+.swiftpm/
+
+# Xcode and build output
+xcuserdata/
+DerivedData/
+build/
+*.log
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+.pytest_cache/

@@ -1,0 +1,45 @@
+{
+ "alerts": [
+  {
+   "acknowledged_by": null,
+   "department": null,
+   "kind": "missed_job",
+   "last_pushed_at": null,
+   "opened_at": 1797493500.0,
+   "push_count": 0,
+   "resolved_at": 1797537600.0,
+   "server": "linux",
+   "severity": "urgent",
+   "subject": "com.example.backup",
+   "text": ""
+  },
+  {
+   "acknowledged_by": null,
+   "department": null,
+   "kind": "usage_floor",
+   "last_pushed_at": null,
+   "opened_at": 1797530400.0,
+   "push_count": 0,
+   "resolved_at": null,
+   "server": "linux",
+   "severity": "normal",
+   "subject": "five_hour",
+   "text": ""
+  },
+  {
+   "acknowledged_by": null,
+   "department": null,
+   "kind": "stalled",
+   "last_pushed_at": null,
+   "opened_at": 1796925600.0,
+   "push_count": 0,
+   "resolved_at": 1796929200.0,
+   "server": "linux",
+   "severity": "normal",
+   "subject": "x",
+   "text": ""
+  }
+ ],
+ "push_log": {},
+ "version": 1
+}

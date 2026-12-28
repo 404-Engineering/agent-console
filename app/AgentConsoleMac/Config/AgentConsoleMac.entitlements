@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- MB6 (decision 14.32): the Mac bridge's local socket folder, and nothing else.
+	     The sandbox, network-client and user-selected-files keys come from the build settings. -->
+	<key>com.apple.security.temporary-exception.files.home-relative-path.read-write</key>
+	<array>
+		<string>/.agent-console/bridge/</string>
+	</array>
+	<!-- MB6b (decision 14.36): connecting to a Unix socket is network-outbound
+	     to the sandbox, so the app may connect to the bridge socket at this one literal path only.
+	     No wildcards, no subpath. Replace USERNAME with your login name before building. -->
+	<key>com.apple.security.temporary-exception.sbpl</key>
+	<string>(allow network-outbound (remote unix-socket (path-literal "/Users/USERNAME/.agent-console/bridge/bridge.sock")))</string>
+</dict>
+</plist>

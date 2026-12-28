@@ -1,0 +1,911 @@
+{
+ "generated_at": 1797606000.0,
+ "window_s": 86400,
+ "finished_24h": true,
+ "nodes": [
+  {
+   "id": "coordinator",
+   "kind": "coordinator",
+   "label": "Coordinator",
+   "source": "fixed"
+  },
+  {
+   "id": "dept:workshop",
+   "kind": "department",
+   "label": "workshop",
+   "department_id": "workshop",
+   "server_id": "mac",
+   "folder": "agents/workshop"
+  },
+  {
+   "id": "dept:sensitive-team",
+   "kind": "department",
+   "label": "sensitive-team",
+   "department_id": "sensitive-team",
+   "server_id": "mac",
+   "folder": "agents/sensitive-team"
+  },
+  {
+   "id": "dept:lab-monitor",
+   "kind": "department",
+   "label": "lab-monitor",
+   "department_id": "lab-monitor",
+   "server_id": "linux",
+   "folder": "agents/lab-monitor"
+  },
+  {
+   "id": "dept:market-research",
+   "kind": "department",
+   "label": "market-research",
+   "department_id": "market-research",
+   "server_id": "mac",
+   "folder": "agents/market-research"
+  },
+  {
+   "id": "dept:sensitive-manager",
+   "kind": "department",
+   "label": "sensitive-manager",
+   "department_id": "sensitive-manager",
+   "server_id": "mac",
+   "folder": "agents/sensitive-manager"
+  },
+  {
+   "id": "dept:sensitive-idle",
+   "kind": "department",
+   "label": "sensitive-idle",
+   "department_id": "sensitive-idle",
+   "server_id": "mac",
+   "folder": "agents/sensitive-idle"
+  },
+  {
+   "id": "dept:ideas-list",
+   "kind": "department",
+   "label": "ideas-list",
+   "department_id": "ideas-list",
+   "server_id": "mac",
+   "folder": "agents/ideas-list"
+  },
+  {
+   "id": "dept:side-project",
+   "kind": "department",
+   "label": "side-project",
+   "department_id": "side-project",
+   "server_id": "mac",
+   "folder": "agents/side-project"
+  },
+  {
+   "id": "dept:intake",
+   "kind": "department",
+   "label": "intake",
+   "department_id": "intake",
+   "server_id": "mac",
+   "folder": "agents/intake"
+  },
+  {
+   "id": "dept:metrics-board",
+   "kind": "department",
+   "label": "metrics-board",
+   "department_id": "metrics-board",
+   "server_id": "mac",
+   "folder": "agents/metrics-board"
+  },
+  {
+   "id": "dept:idle-seats",
+   "kind": "department",
+   "label": "idle-seats",
+   "department_id": "idle-seats",
+   "server_id": "mac",
+   "folder": "agents/idle-seats"
+  },
+  {
+   "id": "session:mac:term_mac1",
+   "kind": "session",
+   "label": "workshop",
+   "server_id": "mac",
+   "terminal_id": "term_mac1",
+   "pane_id": "w1:p1",
+   "workspace_label": "workshop",
+   "agent": "claude",
+   "name": "agent-console PM",
+   "cwd": "/Users/user/agents/workshop",
+   "department_id": "workshop",
+   "state": "working"
+  },
+  {
+   "id": "session:mac:term_mac2",
+   "kind": "session",
+   "label": "demo-sim",
+   "server_id": "mac",
+   "terminal_id": "term_mac2",
+   "pane_id": "w1:p2",
+   "workspace_label": "demo-sim",
+   "agent": "claude",
+   "name": "demo-sim PM",
+   "cwd": "/Users/user/agents/workshop",
+   "department_id": "workshop",
+   "state": "working"
+  },
+  {
+   "id": "session:mac:term_mac3",
+   "kind": "session",
+   "label": "demo-sim",
+   "server_id": "mac",
+   "terminal_id": "term_mac3",
+   "pane_id": "w1:p3",
+   "workspace_label": "demo-sim",
+   "agent": "claude",
+   "name": "E9 \u00b7 backup",
+   "cwd": "/Users/user/agents/workshop",
+   "department_id": "workshop",
+   "state": "working"
+  },
+  {
+   "id": "session:mac:term_mac4",
+   "kind": "session",
+   "label": "demo-sim",
+   "server_id": "mac",
+   "terminal_id": "term_mac4",
+   "pane_id": "w1:p4",
+   "workspace_label": "demo-sim",
+   "agent": "claude",
+   "name": "E10 \u00b7 model fit",
+   "cwd": "/Users/user/agents/workshop",
+   "department_id": "workshop",
+   "state": "stalled"
+  },
+  {
+   "id": "session:mac:term_mac5",
+   "kind": "session",
+   "label": "market-research",
+   "server_id": "mac",
+   "terminal_id": "term_mac5",
+   "pane_id": "w1:p5",
+   "workspace_label": "market-research",
+   "agent": "claude",
+   "name": "market scan",
+   "cwd": "/Users/user/agents/market-research",
+   "department_id": "market-research",
+   "state": "gone"
+  },
+  {
+   "id": "session:mac:term_mac6",
+   "kind": "session",
+   "label": "sensitive-team",
+   "server_id": "mac",
+   "terminal_id": "term_mac6",
+   "pane_id": "w1:p6",
+   "workspace_label": "sensitive-team",
+   "agent": "claude",
+   "name": "close run",
+   "cwd": "/Users/user/agents/sensitive-team",
+   "department_id": "sensitive-team",
+   "state": "done"
+  },
+  {
+   "id": "session:mac:term_mac7",
+   "kind": "session",
+   "label": "sensitive-team",
+   "server_id": "mac",
+   "terminal_id": "term_mac7",
+   "pane_id": "w1:p7",
+   "workspace_label": "sensitive-team",
+   "agent": "claude",
+   "name": "morning run",
+   "cwd": "/Users/user/agents/sensitive-team",
+   "department_id": "sensitive-team",
+   "state": "done"
+  },
+  {
+   "id": "session:linux:term_aaa1",
+   "kind": "session",
+   "label": "lab-monitor",
+   "server_id": "linux",
+   "terminal_id": "term_aaa1",
+   "pane_id": "w1:p1",
+   "workspace_label": "lab-monitor",
+   "agent": "claude",
+   "name": "agent-server bootstrap",
+   "cwd": "/Users/user/agents/lab-monitor",
+   "department_id": "lab-monitor",
+   "state": "blocked_approval"
+  },
+  {
+   "id": "engineer:S3:1797603000",
+   "kind": "engineer",
+   "label": "S3",
+   "engineer_id": "S3",
+   "brief": "agent-console-s3-linux-bridge",
+   "model": "claude-sonnet-5-5",
+   "pid": 40020,
+   "state": "running",
+   "started": 1797603000.0,
+   "ended": null,
+   "exit_code": null,
+   "session_id": null,
+   "report": null,
+   "department_id": "workshop"
+  },
+  {
+   "id": "engineer:D3:1797603120",
+   "kind": "engineer",
+   "label": "D3",
+   "engineer_id": "D3",
+   "brief": "agent-console-d3-r2-city",
+   "model": "claude-sonnet-5-5",
+   "pid": 40021,
+   "state": "running",
+   "started": 1797603120.0,
+   "ended": null,
+   "exit_code": null,
+   "session_id": null,
+   "report": null,
+   "department_id": "workshop"
+  },
+  {
+   "id": "engineer:D4:1797603240",
+   "kind": "engineer",
+   "label": "D4",
+   "engineer_id": "D4",
+   "brief": "agent-console-d4-r2-screens",
+   "model": "claude-sonnet-5-5",
+   "pid": 40022,
+   "state": "running",
+   "started": 1797603240.0,
+   "ended": null,
+   "exit_code": null,
+   "session_id": null,
+   "report": null,
+   "department_id": "workshop"
+  },
+  {
+   "id": "engineer:D5:1797603360",
+   "kind": "engineer",
+   "label": "D5",
+   "engineer_id": "D5",
+   "brief": "agent-console-d5-r2-coordinator-extras",
+   "model": "claude-sonnet-5-5",
+   "pid": 40023,
+   "state": "running",
+   "started": 1797603360.0,
+   "ended": null,
+   "exit_code": null,
+   "session_id": null,
+   "report": null,
+   "department_id": "workshop"
+  },
+  {
+   "id": "engineer:D6:1797603480",
+   "kind": "engineer",
+   "label": "D6",
+   "engineer_id": "D6",
+   "brief": "agent-console-d6-r3-radial",
+   "model": "claude-sonnet-5-5",
+   "pid": 40024,
+   "state": "running",
+   "started": 1797603480.0,
+   "ended": null,
+   "exit_code": null,
+   "session_id": null,
+   "report": null,
+   "department_id": "workshop"
+  },
+  {
+   "id": "engineer:D7:1797605970",
+   "kind": "engineer",
+   "label": "D7",
+   "engineer_id": "D7",
+   "brief": "agent-console-d7-r2-recolour",
+   "model": "claude-sonnet-5-5",
+   "pid": 40025,
+   "state": "running",
+   "started": 1797605970.0,
+   "ended": null,
+   "exit_code": null,
+   "session_id": null,
+   "report": null,
+   "department_id": "workshop"
+  },
+  {
+   "id": "engineer:E6:1797601000",
+   "kind": "engineer",
+   "label": "E6",
+   "engineer_id": "E6",
+   "brief": "agent-console-e6-coordinator-sensitive-move-plan",
+   "model": "claude-sonnet-5-5",
+   "pid": 40026,
+   "state": "finished",
+   "started": 1797601000.0,
+   "ended": 1797605975.0,
+   "exit_code": 0,
+   "session_id": null,
+   "report": "notes/agent-console-e6-coordinator-sensitive-move-plan-report.md",
+   "department_id": "workshop"
+  },
+  {
+   "id": "engineer:D2:1797597000",
+   "kind": "engineer",
+   "label": "D2",
+   "engineer_id": "D2",
+   "brief": "agent-console-d2-graph",
+   "model": "claude-sonnet-5-5",
+   "pid": 40027,
+   "state": "finished",
+   "started": 1797597000.0,
+   "ended": 1797602000.0,
+   "exit_code": 0,
+   "session_id": null,
+   "report": "notes/agent-console-d2-graph-report.md",
+   "department_id": "workshop"
+  },
+  {
+   "id": "engineer:R1:1797586000",
+   "kind": "engineer",
+   "label": "R1",
+   "engineer_id": "R1",
+   "brief": "agent-console-r1-graph-links",
+   "model": "claude-sonnet-5-5",
+   "pid": 40028,
+   "state": "finished",
+   "started": 1797586000.0,
+   "ended": 1797591000.0,
+   "exit_code": 0,
+   "session_id": null,
+   "report": "notes/agent-console-r1-graph-links-report.md",
+   "department_id": "workshop"
+  },
+  {
+   "id": "engineer:E11:1797604200",
+   "kind": "engineer",
+   "label": "E11",
+   "engineer_id": "E11",
+   "brief": "demo-sim-e11-recording",
+   "model": "claude-sonnet-5-5",
+   "pid": 40029,
+   "state": "running",
+   "started": 1797604200.0,
+   "ended": null,
+   "exit_code": null,
+   "session_id": null,
+   "report": null,
+   "department_id": "workshop"
+  },
+  {
+   "id": "job:mac:sensitive-morning",
+   "kind": "job",
+   "label": "sensitive-morning 09:35",
+   "job_kind": "launchd",
+   "server_id": "mac",
+   "department_id": "sensitive-team"
+  },
+  {
+   "id": "job:mac:sensitive-close",
+   "kind": "job",
+   "label": "sensitive-close 16:05",
+   "job_kind": "launchd",
+   "server_id": "mac",
+   "department_id": "sensitive-team"
+  },
+  {
+   "id": "job:mac:vps-backup",
+   "kind": "job",
+   "label": "vps-backup 02:30",
+   "job_kind": "launchd",
+   "server_id": "mac"
+  },
+  {
+   "id": "job:mac:ios-resign",
+   "kind": "job",
+   "label": "iOS re-sign ~01:00",
+   "job_kind": "launchd",
+   "server_id": "mac"
+  },
+  {
+   "id": "job:mac:intake-mail",
+   "kind": "job",
+   "label": "intake: mail check",
+   "job_kind": "session-cron",
+   "server_id": "mac",
+   "department_id": "intake"
+  },
+  {
+   "id": "server:mac",
+   "kind": "server",
+   "label": "mac",
+   "server_id": "mac",
+   "reachable": true
+  },
+  {
+   "id": "server:linux",
+   "kind": "server",
+   "label": "linux",
+   "server_id": "linux",
+   "reachable": true
+  }
+ ],
+ "edges": [
+  {
+   "from": "coordinator",
+   "to": "dept:workshop",
+   "kind": "can_route_to",
+   "source": "fixed",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "coordinator",
+   "to": "dept:sensitive-team",
+   "kind": "can_route_to",
+   "source": "fixed",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "coordinator",
+   "to": "dept:lab-monitor",
+   "kind": "can_route_to",
+   "source": "fixed",
+   "confidence": "heuristic",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "coordinator",
+   "to": "dept:market-research",
+   "kind": "can_route_to",
+   "source": "fixed",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "coordinator",
+   "to": "dept:sensitive-manager",
+   "kind": "can_route_to",
+   "source": "fixed",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "coordinator",
+   "to": "dept:sensitive-idle",
+   "kind": "can_route_to",
+   "source": "fixed",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "coordinator",
+   "to": "dept:ideas-list",
+   "kind": "can_route_to",
+   "source": "fixed",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "coordinator",
+   "to": "dept:side-project",
+   "kind": "can_route_to",
+   "source": "fixed",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "coordinator",
+   "to": "dept:intake",
+   "kind": "can_route_to",
+   "source": "fixed",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "coordinator",
+   "to": "dept:metrics-board",
+   "kind": "can_route_to",
+   "source": "fixed",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "coordinator",
+   "to": "dept:idle-seats",
+   "kind": "can_route_to",
+   "source": "fixed",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "server:mac",
+   "to": "session:mac:term_mac1",
+   "kind": "runs_on",
+   "source": "herdr",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "server:mac",
+   "to": "session:mac:term_mac2",
+   "kind": "runs_on",
+   "source": "herdr",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "dept:workshop",
+   "to": "session:mac:term_mac1",
+   "kind": "has_session",
+   "source": "herdr",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "dept:workshop",
+   "to": "session:mac:term_mac2",
+   "kind": "has_session",
+   "source": "herdr",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "server:mac",
+   "to": "session:mac:term_mac3",
+   "kind": "runs_on",
+   "source": "herdr",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "server:mac",
+   "to": "session:mac:term_mac4",
+   "kind": "runs_on",
+   "source": "herdr",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "dept:workshop",
+   "to": "session:mac:term_mac3",
+   "kind": "has_session",
+   "source": "herdr",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "session:mac:term_mac2",
+   "to": "session:mac:term_mac3",
+   "kind": "started",
+   "source": "ps",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "dept:workshop",
+   "to": "session:mac:term_mac4",
+   "kind": "has_session",
+   "source": "herdr",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "session:mac:term_mac2",
+   "to": "session:mac:term_mac4",
+   "kind": "started",
+   "source": "ps",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "server:mac",
+   "to": "session:mac:term_mac5",
+   "kind": "runs_on",
+   "source": "herdr",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "dept:market-research",
+   "to": "session:mac:term_mac5",
+   "kind": "has_session",
+   "source": "herdr",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "server:mac",
+   "to": "session:mac:term_mac6",
+   "kind": "runs_on",
+   "source": "herdr",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "server:mac",
+   "to": "session:mac:term_mac7",
+   "kind": "runs_on",
+   "source": "herdr",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "dept:sensitive-team",
+   "to": "session:mac:term_mac7",
+   "kind": "has_session",
+   "source": "herdr",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "dept:sensitive-team",
+   "to": "session:mac:term_mac6",
+   "kind": "has_session",
+   "source": "herdr",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "server:linux",
+   "to": "session:linux:term_aaa1",
+   "kind": "runs_on",
+   "source": "herdr",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "dept:lab-monitor",
+   "to": "session:linux:term_aaa1",
+   "kind": "has_session",
+   "source": "herdr",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "session:mac:term_mac1",
+   "to": "engineer:S3:1797603000",
+   "kind": "started",
+   "source": "ps",
+   "confidence": "reliable",
+   "first_seen": 1797603000.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "engineer:S3:1797603000",
+   "to": "session:mac:term_mac1",
+   "kind": "reports_to",
+   "source": "ps",
+   "confidence": "reliable",
+   "first_seen": 1797603000.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "session:mac:term_mac1",
+   "to": "engineer:D3:1797603120",
+   "kind": "started",
+   "source": "ps",
+   "confidence": "reliable",
+   "first_seen": 1797603120.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "engineer:D3:1797603120",
+   "to": "session:mac:term_mac1",
+   "kind": "reports_to",
+   "source": "ps",
+   "confidence": "reliable",
+   "first_seen": 1797603120.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "session:mac:term_mac1",
+   "to": "engineer:D4:1797603240",
+   "kind": "started",
+   "source": "ps",
+   "confidence": "reliable",
+   "first_seen": 1797603240.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "engineer:D4:1797603240",
+   "to": "session:mac:term_mac1",
+   "kind": "reports_to",
+   "source": "ps",
+   "confidence": "reliable",
+   "first_seen": 1797603240.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "session:mac:term_mac1",
+   "to": "engineer:D5:1797603360",
+   "kind": "started",
+   "source": "ps",
+   "confidence": "reliable",
+   "first_seen": 1797603360.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "engineer:D5:1797603360",
+   "to": "session:mac:term_mac1",
+   "kind": "reports_to",
+   "source": "ps",
+   "confidence": "reliable",
+   "first_seen": 1797603360.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "session:mac:term_mac1",
+   "to": "engineer:D6:1797603480",
+   "kind": "started",
+   "source": "ps",
+   "confidence": "reliable",
+   "first_seen": 1797603480.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "engineer:D6:1797603480",
+   "to": "session:mac:term_mac1",
+   "kind": "reports_to",
+   "source": "ps",
+   "confidence": "reliable",
+   "first_seen": 1797603480.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "session:mac:term_mac1",
+   "to": "engineer:D7:1797605970",
+   "kind": "started",
+   "source": "ps",
+   "confidence": "reliable",
+   "first_seen": 1797605970.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "engineer:D7:1797605970",
+   "to": "session:mac:term_mac1",
+   "kind": "reports_to",
+   "source": "ps",
+   "confidence": "reliable",
+   "first_seen": 1797605970.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "session:mac:term_mac1",
+   "to": "engineer:E6:1797601000",
+   "kind": "started",
+   "source": "spawns",
+   "confidence": "heuristic",
+   "first_seen": 1797601000.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "engineer:E6:1797601000",
+   "to": "session:mac:term_mac1",
+   "kind": "reports_to",
+   "source": "spawns",
+   "confidence": "heuristic",
+   "first_seen": 1797601000.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "session:mac:term_mac1",
+   "to": "engineer:D2:1797597000",
+   "kind": "started",
+   "source": "spawns",
+   "confidence": "heuristic",
+   "first_seen": 1797597000.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "engineer:D2:1797597000",
+   "to": "session:mac:term_mac1",
+   "kind": "reports_to",
+   "source": "spawns",
+   "confidence": "heuristic",
+   "first_seen": 1797597000.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "session:mac:term_mac1",
+   "to": "engineer:R1:1797586000",
+   "kind": "started",
+   "source": "spawns",
+   "confidence": "heuristic",
+   "first_seen": 1797586000.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "engineer:R1:1797586000",
+   "to": "session:mac:term_mac1",
+   "kind": "reports_to",
+   "source": "spawns",
+   "confidence": "heuristic",
+   "first_seen": 1797586000.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "session:mac:term_mac2",
+   "to": "engineer:E11:1797604200",
+   "kind": "started",
+   "source": "ps",
+   "confidence": "reliable",
+   "first_seen": 1797604200.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "engineer:E11:1797604200",
+   "to": "session:mac:term_mac2",
+   "kind": "reports_to",
+   "source": "ps",
+   "confidence": "reliable",
+   "first_seen": 1797604200.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "job:mac:sensitive-morning",
+   "to": "session:mac:term_mac7",
+   "kind": "job_fired",
+   "source": "launchd",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  },
+  {
+   "from": "job:mac:sensitive-close",
+   "to": "session:mac:term_mac6",
+   "kind": "job_fired",
+   "source": "launchd",
+   "confidence": "reliable",
+   "first_seen": 1797602400.0,
+   "last_seen": 1797606000.0
+  }
+ ],
+ "counts": {
+  "nodes": {
+   "coordinator": 1,
+   "department": 11,
+   "session": 8,
+   "engineer": 10,
+   "job": 5,
+   "server": 2
+  },
+  "edges": {
+   "can_route_to/fixed": 11,
+   "runs_on/herdr": 8,
+   "has_session/herdr": 8,
+   "started/ps": 9,
+   "reports_to/ps": 7,
+   "started/spawns": 3,
+   "reports_to/spawns": 3,
+   "job_fired/launchd": 2
+  }
+ },
+ "meta": {
+  "spawn_lines_malformed": 0,
+  "spawn_exits_without_start": 0,
+  "subagents_unlinked": 0
+ }
+}

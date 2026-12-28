@@ -1,0 +1,33 @@
+{
+  "rows": [
+    {
+      "ts": 1797606000.0,
+      "event": "control",
+      "device": "Mac",
+      "node": "nEXAMPLE1CNTRL",
+      "user": "user@example.com",
+      "action": "approve",
+      "server": "linux",
+      "workspace": "research",
+      "terminal_id": "term_bbb1",
+      "pane_id": "w1:p2",
+      "option": "1",
+      "prompt_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "tier": "2",
+      "pending_id": "abc123",
+      "result": "sent",
+      "department_id": "research"
+    }
+  ],
+  "count": 1,
+  "next_cursor": "2026-12:4096",
+  "malformed_skipped": 0,
+  "limit": 100,
+  "max_page": 500,
+  "filter": {
+    "device": [
+      "Mac"
+    ]
+  },
+  "server_id": "linux"
+}

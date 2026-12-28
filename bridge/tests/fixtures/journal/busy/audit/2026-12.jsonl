@@ -1,0 +1,8 @@
+{"ts":"2026-12-17T14:00:00Z","method":"GET","path":"/v1/snapshot","device":"iPhone","status":200}
+{"ts":"2026-12-17T14:00:05Z","method":"GET","path":"/v1/graph?secret=abc","device":"iPhone","status":200}
+{"ts":"2026-12-17T15:00:00Z","method":"GET","path":"/health","device":"iPad","status":200}
+{"ts":"2026-12-17T15:01:00Z","method":"GET","path":"/v1/snapshot","device":null,"status":403,"reason":"no device"}
+{"ts":"2026-12-17T16:00:00Z","action":"send_text","device":"iPhone","text":"yes please go ahead","result":"sent","tier":1}
+{"ts":"2026-12-17T16:01:00Z","action":"approve_prompt","device":"iPhone","result":"sent","tier":2}
+{"ts":"2026-12-17T16:02:00Z","action":"send_text","device":"iPhone","text":"hi","result":"refused"}
+{"ts":"2026-12-16T14:00:00Z","method":"GET","path":"/v1/snapshot","device":"iPhone","status":200}

@@ -1,0 +1,40 @@
+{
+  "generated_at": 1797606000.0,
+  "pending": [
+    {
+      "action": "approve",
+      "confirm_not_before": 1797606000.0,
+      "created_at": 1797606000.0,
+      "department_id": "research",
+      "expires_at": 1797606060.0,
+      "hash": "45a1828bdc3239c32d11ed401322aa2cbb591a827eb8645612a59b73ecb4e3b9",
+      "id": "yK6uNbwnGyZ3k_Bgm-57aq-b49XjkPeQ",
+      "option": "1",
+      "prompt_hash": "83f1faf6f8d17a3bf2e40be9150b5300cf4b459a902906fd153cff7f97d6beca",
+      "prompt_text": "Bash command\n\n  rm -rf /tmp/example-build\n  Remove the temporary build directory\n\nDo you want to proceed?\n\u276f 1. Yes\n  2. Yes, and don't ask again for rm commands in /home/user/project\n  3. No, and tell Claude what to do differently (esc)",
+      "server_id": "linux",
+      "terminal_id": "term_bbb1",
+      "tier": "2",
+      "typed_name_required": false,
+      "workspace_label": "research"
+    },
+    {
+      "action": "keys",
+      "confirm_not_before": 1797606000.0,
+      "created_at": 1797606000.0,
+      "department_id": "workshop",
+      "expires_at": 1797606060.0,
+      "hash": "aa2c85328ca3b0d49901ef499ca140fd6561b24e01d70b86daafb7d9102a5729",
+      "id": "EhlVmtjt4TtGbxb_TnxmhZecmEIGxU65",
+      "keys": [
+        "esc"
+      ],
+      "server_id": "linux",
+      "terminal_id": "term_aaa2",
+      "tier": "2",
+      "typed_name_required": false,
+      "workspace_label": "workshop"
+    }
+  ],
+  "total": 2
+}

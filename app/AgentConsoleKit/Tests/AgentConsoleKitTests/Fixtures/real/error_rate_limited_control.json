@@ -1,0 +1,6 @@
+{
+  "code": "rate_limited",
+  "error": "refused",
+  "message": "at most 3 approvals a minute",
+  "retry_after": 60
+}

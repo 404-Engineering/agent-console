@@ -1,0 +1,21 @@
+{
+  "generated_at": 1797606000.0,
+  "state": "ok",
+  "problem": null,
+  "age_s": 60.0,
+  "taken_at": 1797605940.0,
+  "five_hour_pct": 19.0,
+  "weekly_pct": 25.0,
+  "five_hour_resets_at": null,
+  "weekly_resets_at": null,
+  "source": "claude-code-statusline",
+  "at_floor": [],
+  "pause_recommended": false,
+  "pause_flag": false,
+  "paused": false,
+  "pause": null,
+  "floors": {
+    "weekly_pct": 85.0,
+    "five_hour_pct": 80.0
+  }
+}

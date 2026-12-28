@@ -1,0 +1,115 @@
+{
+  "generated_at": 1797606000.0,
+  "window_s": 86400,
+  "finished_24h": false,
+  "nodes": [
+    {
+      "id": "coordinator",
+      "kind": "coordinator",
+      "label": "Coordinator",
+      "source": "fixed"
+    },
+    {
+      "id": "dept:workshop",
+      "kind": "department",
+      "label": "Workshop",
+      "department_id": "workshop",
+      "server_id": "linux",
+      "folder": "agents/workshop"
+    },
+    {
+      "id": "session:linux:term_aaa1",
+      "kind": "session",
+      "label": "workshop",
+      "server_id": "linux",
+      "terminal_id": "term_aaa1",
+      "pane_id": "w1:p1",
+      "workspace_label": "workshop",
+      "agent": "claude",
+      "name": null,
+      "cwd": "/home/user/agents/workshop",
+      "department_id": "workshop",
+      "state": "working"
+    },
+    {
+      "id": "engineer:B3:1797600000",
+      "kind": "engineer",
+      "label": "B3",
+      "engineer_id": "B3",
+      "brief": "agent-console-b3",
+      "model": "claude-opus-5-5",
+      "pid": 4242,
+      "state": "running",
+      "started": 1797600000.0,
+      "ended": null,
+      "exit_code": null,
+      "session_id": null,
+      "report": null,
+      "department_id": "workshop"
+    },
+    {
+      "id": "subagent:s:a",
+      "kind": "subagent",
+      "label": "ab12cd34",
+      "agent_id": "a",
+      "parent_session_id": "s",
+      "started": 1797600100.0,
+      "ended": 1797600200.0
+    },
+    {
+      "id": "job:linux:sensitive-morning",
+      "kind": "job",
+      "label": "sensitive-morning",
+      "job_kind": "systemd",
+      "server_id": "linux",
+      "department_id": "workshop"
+    },
+    {
+      "id": "server:linux",
+      "kind": "server",
+      "label": "linux",
+      "server_id": "linux",
+      "reachable": true
+    }
+  ],
+  "edges": [
+    {
+      "from": "dept:workshop",
+      "to": "session:linux:term_aaa1",
+      "kind": "has_session",
+      "source": "herdr",
+      "confidence": "reliable",
+      "first_seen": 1797606000.0,
+      "last_seen": 1797606000.0
+    },
+    {
+      "from": "session:linux:term_aaa1",
+      "to": "engineer:B3:1797600000",
+      "kind": "started",
+      "source": "spawns",
+      "confidence": "heuristic",
+      "first_seen": 1797600000.0,
+      "last_seen": 1797606000.0,
+      "candidates": 2
+    }
+  ],
+  "counts": {
+    "nodes": {
+      "department": 2,
+      "coordinator": 1,
+      "job": 1,
+      "server": 1,
+      "session": 3
+    },
+    "edges": {
+      "can_route_to/fixed": 2,
+      "has_session/herdr": 3,
+      "runs_on/herdr": 3
+    }
+  },
+  "meta": {
+    "spawn_lines_malformed": 0,
+    "spawn_exits_without_start": 0,
+    "subagents_unlinked": 0
+  }
+}

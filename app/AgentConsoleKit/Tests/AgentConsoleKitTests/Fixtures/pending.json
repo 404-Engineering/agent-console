@@ -1,0 +1,19 @@
+{
+  "pending": {
+    "id": "r4nd0m",
+    "hash": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "tier": "2",
+    "action": "approve",
+    "server_id": "linux",
+    "terminal_id": "term_bbb1",
+    "created_at": 1797606000.0,
+    "expires_at": 1797606060.0,
+    "confirm_not_before": 1797606000.0,
+    "typed_name_required": false,
+    "department_id": "research",
+    "workspace_label": "research",
+    "option": "1",
+    "prompt_text": "Bash command\n...",
+    "prompt_hash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+  }
+}

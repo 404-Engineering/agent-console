@@ -1,0 +1,7 @@
+{
+  "v": 1,
+  "type": "stream_mode",
+  "terminal_id": "term_aaa1",
+  "mode": "fallback",
+  "reason": "observer failed"
+}

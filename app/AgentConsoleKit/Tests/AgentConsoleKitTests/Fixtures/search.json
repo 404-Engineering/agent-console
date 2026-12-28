@@ -1,0 +1,33 @@
+{
+  "generated_at": 1797606000.0,
+  "hits": [
+    {
+      "session_id": "aaaaaaaa-1111-2222-3333-444444444444",
+      "department": "workshop",
+      "time": "2026-12-18T17:00:02Z",
+      "ts": 1797602402.0,
+      "role": "user",
+      "subagent": false,
+      "agent_id": null,
+      "snippet": "zebra three",
+      "server": "linux"
+    }
+  ],
+  "hidden": 0,
+  "total": 3,
+  "offset": 0,
+  "limit": 2,
+  "next_offset": 2,
+  "truncated": false,
+  "indexed_at": "2026-12-18T18:00:00Z",
+  "cursor": "0",
+  "next_cursor": "2",
+  "filter": {
+    "q_terms": 1,
+    "department": null,
+    "session": null,
+    "role": null,
+    "from": null,
+    "to": null
+  }
+}

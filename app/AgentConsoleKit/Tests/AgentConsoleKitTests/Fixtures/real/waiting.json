@@ -1,0 +1,25 @@
+{
+  "generated_at": 1797606000.0,
+  "items": [
+    {
+      "body": "Pick one.",
+      "body_truncated": false,
+      "created": 1797584400.0,
+      "free_text": false,
+      "from": "workshop",
+      "id": "2026-12-18-workshop-001",
+      "kind": "decision",
+      "options": [
+        "A",
+        "B"
+      ],
+      "recommended": "A",
+      "seen_at": 1797606000.0,
+      "seen_by": "Mac",
+      "session": null,
+      "status": "open"
+    }
+  ],
+  "problems": [],
+  "total": 1
+}

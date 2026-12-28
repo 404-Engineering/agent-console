@@ -1,0 +1,47 @@
+{
+  "after_cursor": "c1.eyJtIjo2MjR9",
+  "before_cursor": null,
+  "department": "workshop",
+  "generated_at": 1797606000.0,
+  "hidden_lines": 1,
+  "limit": 200,
+  "messages": [
+    {
+      "agent_id": null,
+      "role": "user",
+      "subagent": false,
+      "text": "find the zebra",
+      "time": "2026-12-18T14:00:00Z",
+      "ts": 1797602400.0
+    },
+    {
+      "agent_id": null,
+      "role": "user",
+      "subagent": false,
+      "text": "another zebra here",
+      "time": "2026-12-18T14:00:01Z",
+      "ts": 1797602401.0
+    },
+    {
+      "agent_id": null,
+      "role": "user",
+      "subagent": false,
+      "text": "zebra three",
+      "time": "2026-12-18T14:00:02Z",
+      "ts": 1797602402.0
+    },
+    {
+      "agent_id": null,
+      "role": "user",
+      "subagent": false,
+      "text": "[line hidden]",
+      "time": "2026-12-18T14:00:03Z",
+      "ts": 1797602403.0
+    }
+  ],
+  "older_messages_cut": 0,
+  "partial": false,
+  "server": "linux",
+  "session_id": "aaaaaaaa-1111-2222-3333-444444444444",
+  "subagent_files_skipped": 0
+}

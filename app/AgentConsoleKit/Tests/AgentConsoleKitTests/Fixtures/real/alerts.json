@@ -1,0 +1,51 @@
+{
+  "alerts": [
+    {
+      "acknowledged_by": null,
+      "department": "workshop",
+      "id": "linux:missed_job:sensitive-morning",
+      "key": [
+        "linux",
+        "missed_job",
+        "sensitive-morning"
+      ],
+      "kind": "missed_job",
+      "last_pushed_at": null,
+      "open": true,
+      "opened_at": 1797605100.0,
+      "push_count": 0,
+      "resolution_note": null,
+      "resolved_at": null,
+      "server": "linux",
+      "severity": "urgent",
+      "subject": "sensitive-morning",
+      "text": "sensitive-morning did not run on time"
+    },
+    {
+      "acknowledged_by": null,
+      "department": null,
+      "id": "linux:usage_floor:weekly",
+      "key": [
+        "linux",
+        "usage_floor",
+        "weekly"
+      ],
+      "kind": "usage_floor",
+      "last_pushed_at": null,
+      "open": false,
+      "opened_at": 1797598800.0,
+      "push_count": 0,
+      "resolution_note": "usage reset",
+      "resolved_at": 1797602400.0,
+      "server": "linux",
+      "severity": "normal",
+      "subject": "weekly",
+      "text": "weekly usage at the floor"
+    }
+  ],
+  "generated_at": 1797606000.0,
+  "limit": 100,
+  "offset": 0,
+  "open_count": 1,
+  "total": 2
+}

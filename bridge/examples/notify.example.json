@@ -1,0 +1,6 @@
+{
+  "mode": "dry-run",
+  "host": "push-host.example.ts.net",
+  "key_path": "~/.ssh/push_example_ed25519",
+  "remote_command": "push-notify"
+}

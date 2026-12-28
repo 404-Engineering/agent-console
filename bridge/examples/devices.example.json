@@ -1,0 +1,7 @@
+{
+  "devices": [
+    {"name": "Mac", "node": "nEXAMPLE1CNTRL"},
+    {"name": "iPad", "node": "nEXAMPLE2CNTRL"},
+    {"name": "iPhone", "node": "nEXAMPLE3CNTRL"}
+  ]
+}

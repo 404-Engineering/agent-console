@@ -1,0 +1,29 @@
+{
+  "code": "prompt_changed",
+  "error": "refused",
+  "message": "the prompt changed",
+  "prompt_card": {
+    "kind": "permission",
+    "options": [
+      {
+        "key": "1",
+        "label": "Yes",
+        "selected": true
+      },
+      {
+        "key": "2",
+        "label": "Yes, and don't ask again for rm commands in /home/user/project",
+        "selected": false
+      },
+      {
+        "key": "3",
+        "label": "No, and tell Claude what to do differently (esc)",
+        "selected": false
+      }
+    ],
+    "prompt_hash": "83f1faf6f8d17a3bf2e40be9150b5300cf4b459a902906fd153cff7f97d6beca",
+    "secret_suspected": false,
+    "text": "Bash command\n\n  rm -rf /tmp/example-build\n  Remove the temporary build directory\n\nDo you want to proceed?\n\u276f 1. Yes\n  2. Yes, and don't ask again for rm commands in /home/user/project\n  3. No, and tell Claude what to do differently (esc)",
+    "title": "Bash command"
+  }
+}

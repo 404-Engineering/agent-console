@@ -1,0 +1,24 @@
+{
+  "age_s": 60.0,
+  "at_floor": [
+    "weekly",
+    "five_hour"
+  ],
+  "five_hour_pct": 91.0,
+  "five_hour_resets_at": null,
+  "floors": {
+    "five_hour_pct": 80.0,
+    "weekly_pct": 85.0
+  },
+  "generated_at": 1797606000.0,
+  "pause": null,
+  "pause_flag": false,
+  "pause_recommended": true,
+  "paused": false,
+  "problem": null,
+  "source": "manual",
+  "state": "ok",
+  "taken_at": 1797605940.0,
+  "weekly_pct": 86.0,
+  "weekly_resets_at": null
+}

@@ -1,0 +1,20 @@
+{
+  "answered": true,
+  "item": {
+    "answer": "A",
+    "answered_at": "2026-12-18T10:00:00-05:00",
+    "answered_by": "Mac",
+    "created": 1797584400.0,
+    "free_text": false,
+    "from": "workshop",
+    "id": "2026-12-18-workshop-001",
+    "kind": "decision",
+    "options": [
+      "A",
+      "B"
+    ],
+    "session": null,
+    "status": "answered"
+  },
+  "tell": null
+}

@@ -1,0 +1,10 @@
+{
+  "at": 1797606000.0,
+  "from": "dept:workshop",
+  "id": "waiting:2026-12-18-workshop-001",
+  "kind": "waiting_new",
+  "source": "waiting",
+  "to": "owner",
+  "type": "flow",
+  "v": 1
+}

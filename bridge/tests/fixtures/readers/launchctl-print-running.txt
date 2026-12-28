@@ -1,0 +1,17 @@
+gui/501/com.example.sensitive-morning = {
+	active count = 0
+	path = /Users/EXAMPLE/Library/LaunchAgents/com.example.sensitive-morning.plist
+	type = LaunchAgent
+	state = running
+	pid = 4242
+
+	program = /bin/bash
+	arguments = {
+		/bin/bash
+		/Users/EXAMPLE/agents/coordinator/notes/sensitive-run-launcher.sh
+		morning
+	}
+
+	runs = 1
+	last exit code = 0
+}

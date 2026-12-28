@@ -1,0 +1,14 @@
+● Let me check which approach you prefer.
+
+────────────────────────────────────────────────────────────────────────────────
+ ☐ Approach
+
+Which approach do you want for the cache layer?
+
+❯ 1. In-memory dict
+     Fast and simple; lost on restart
+  2. SQLite file
+     Survives restarts; a little slower
+  3. Type something.
+
+ Enter to select · ↑/↓ to navigate · Esc to cancel

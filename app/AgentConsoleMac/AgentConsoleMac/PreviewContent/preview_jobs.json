@@ -1,0 +1,31 @@
+{
+  "generated_at": 1797606000.0,
+  "jobs": [
+    {
+      "id": "linux:sensitive-morning",
+      "label": "sensitive-morning",
+      "server_id": "linux",
+      "department_id": "workshop",
+      "kind": "systemd",
+      "schedule": "09:35 Mon-Fri New York",
+      "next_expected_at": 1797863700.0,
+      "expires_at": null,
+      "grace_s": 600.0,
+      "duplicate_runs": 0,
+      "status": "missed",
+      "status_detail": "no evidence of a run 0:25:00 after the expected time",
+      "expected_at": 1797604500.0,
+      "fires": [
+        {
+          "expected_at": 1797604500.0,
+          "status": "missed",
+          "detail": "no evidence of a run 0:25:00 after the expected time",
+          "started_at": null,
+          "ended_at": null,
+          "exit_code": null
+        }
+      ]
+    }
+  ],
+  "problems": []
+}

@@ -1,0 +1,76 @@
+{
+  "generated_at": 1797606000.0,
+  "filter": {
+    "project": null,
+    "department": null
+  },
+  "total": 1,
+  "projects": [
+    "demo"
+  ],
+  "departments": [
+    "workshop"
+  ],
+  "problems": [
+    {
+      "path": "briefs/bad.md",
+      "reason": "unreadable"
+    }
+  ],
+  "columns": [
+    {
+      "name": "Brief written",
+      "count": 1,
+      "cards": [
+        {
+          "id": "workshop/demo-a1-first",
+          "name": "demo-a1-first",
+          "title": "Brief A1: first",
+          "department": "workshop",
+          "project": "demo",
+          "model": "Sonnet",
+          "engineer": "a1",
+          "column": "Brief written",
+          "placement_guessed": false,
+          "brief_file": "/home/user/agents/workshop/briefs/demo-a1-first.md",
+          "progress_file": null,
+          "progress_guessed": false,
+          "report_file": null,
+          "report_guessed": false,
+          "started_at": null,
+          "finished_at": null,
+          "times_guessed": false,
+          "updated_at": "2026-12-18T18:11:46.173573+00:00",
+          "waiting_item": null,
+          "session": null,
+          "commit": null,
+          "exit_code": null,
+          "malformed": null,
+          "reasons": [
+            "brief file only"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Running",
+      "count": 0,
+      "cards": []
+    },
+    {
+      "name": "Waiting on you",
+      "count": 0,
+      "cards": []
+    },
+    {
+      "name": "Done",
+      "count": 0,
+      "cards": []
+    },
+    {
+      "name": "Committed or pushed",
+      "count": 0,
+      "cards": []
+    }
+  ]
+}

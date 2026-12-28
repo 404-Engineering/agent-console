@@ -1,0 +1,25 @@
+{
+  "acknowledged": true,
+  "alert": {
+    "acknowledged_by": "Mac",
+    "department": "workshop",
+    "id": "linux:missed_job:sensitive-morning",
+    "key": [
+      "linux",
+      "missed_job",
+      "sensitive-morning"
+    ],
+    "kind": "missed_job",
+    "last_pushed_at": null,
+    "open": true,
+    "opened_at": 1797605100.0,
+    "push_count": 0,
+    "resolution_note": null,
+    "resolved_at": null,
+    "server": "linux",
+    "severity": "urgent",
+    "subject": "sensitive-morning",
+    "text": "sensitive-morning did not run on time"
+  },
+  "already": false
+}
